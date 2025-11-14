@@ -1,0 +1,7 @@
+opencv-python
+tensorflow
+numpy
+pandas
+playsound
+matplotlib
+scikit-learn
